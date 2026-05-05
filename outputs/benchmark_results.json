@@ -1,0 +1,664 @@
+[
+  {
+    "id": "q01",
+    "type": "factoid",
+    "question": "Who is the CEO of OpenAI?",
+    "ground_truth": "Sam Altman",
+    "flat_answer": "Sam Altman serves as the CEO of OpenAI.",
+    "flat_score": 1.0,
+    "flat_halluc": false,
+    "flat_latency": 1.15,
+    "flat_retrieved": [
+      "doc_01_openai",
+      "doc_15_ilya_sutskever",
+      "doc_18_dario_amodei",
+      "doc_14_andrej_karpathy"
+    ],
+    "graph_answer": "Sam Altman serves as the CEO of OpenAI.",
+    "graph_score": 1.0,
+    "graph_halluc": false,
+    "graph_latency": 1.75,
+    "graph_seeds": [
+      "Sam Altman",
+      "Ilya Sutskever",
+      "Elon Musk",
+      "John Schulman",
+      "OpenAI",
+      "Wojciech Zaremba"
+    ],
+    "graph_subgraph": [
+      100,
+      161
+    ]
+  },
+  {
+    "id": "q02",
+    "type": "factoid",
+    "question": "When was Anthropic founded and by whom?",
+    "ground_truth": "Anthropic was founded in 2021 by Dario Amodei and Daniela Amodei.",
+    "flat_answer": "Anthropic was founded in 2021 by Dario Amodei and Daniela Amodei.",
+    "flat_score": 1.0,
+    "flat_halluc": false,
+    "flat_latency": 1.28,
+    "flat_retrieved": [
+      "doc_02_anthropic",
+      "doc_18_dario_amodei",
+      "doc_08_huggingface",
+      "doc_01_openai"
+    ],
+    "graph_answer": "Anthropic was founded in 2021 by Dario Amodei and Daniela Amodei.",
+    "graph_score": 1.0,
+    "graph_halluc": false,
+    "graph_latency": 2.22,
+    "graph_seeds": [
+      "Anthropic",
+      "Google",
+      "Dario Amodei",
+      "Amazon",
+      "Tom Brown",
+      "Daniela Amodei"
+    ],
+    "graph_subgraph": [
+      64,
+      110
+    ]
+  },
+  {
+    "id": "q03",
+    "type": "factoid",
+    "question": "Who acquired DeepMind and in what year?",
+    "ground_truth": "Google acquired DeepMind in 2014.",
+    "flat_answer": "Google acquired DeepMind in 2014.",
+    "flat_score": 1.0,
+    "flat_halluc": false,
+    "flat_latency": 0.96,
+    "flat_retrieved": [
+      "doc_03_deepmind",
+      "doc_04_google_brain",
+      "doc_01_openai",
+      "doc_05_inflection"
+    ],
+    "graph_answer": "Google acquired DeepMind in 2014.",
+    "graph_score": 1.0,
+    "graph_halluc": false,
+    "graph_latency": 1.6,
+    "graph_seeds": [
+      "Demis Hassabis",
+      "Google",
+      "Mustafa Suleyman",
+      "DeepMind",
+      "Google Brain",
+      "AlphaGo",
+      "Google DeepMind"
+    ],
+    "graph_subgraph": [
+      80,
+      130
+    ]
+  },
+  {
+    "id": "q04",
+    "type": "factoid",
+    "question": "Which company developed the Grok chatbot?",
+    "ground_truth": "xAI",
+    "flat_answer": "The Grok chatbot was developed by xAI.",
+    "flat_score": 1.0,
+    "flat_halluc": false,
+    "flat_latency": 1.14,
+    "flat_retrieved": [
+      "doc_06_xai",
+      "doc_07_cohere",
+      "doc_05_inflection",
+      "doc_01_openai"
+    ],
+    "graph_answer": "xAI developed the Grok chatbot.",
+    "graph_score": 1.0,
+    "graph_halluc": false,
+    "graph_latency": 1.88,
+    "graph_seeds": [
+      "March 2023",
+      "SpaceX",
+      "X platform",
+      "Tesla",
+      "xAI",
+      "Grok chatbot"
+    ],
+    "graph_subgraph": [
+      27,
+      36
+    ]
+  },
+  {
+    "id": "q05",
+    "type": "factoid",
+    "question": "Who founded Microsoft?",
+    "ground_truth": "Bill Gates and Paul Allen founded Microsoft in 1975.",
+    "flat_answer": "Microsoft was founded by Bill Gates and Paul Allen in 1975.",
+    "flat_score": 1.0,
+    "flat_halluc": false,
+    "flat_latency": 0.91,
+    "flat_retrieved": [
+      "doc_11_microsoft_ai",
+      "doc_05_inflection",
+      "doc_01_openai",
+      "doc_06_xai"
+    ],
+    "graph_answer": "Microsoft was founded by Bill Gates and Paul Allen.",
+    "graph_score": 1.0,
+    "graph_halluc": false,
+    "graph_latency": 2.1,
+    "graph_seeds": [
+      "Bill Gates",
+      "Albuquerque",
+      "Satya Nadella",
+      "New Mexico",
+      "GitHub",
+      "Microsoft",
+      "Paul Allen"
+    ],
+    "graph_subgraph": [
+      48,
+      84
+    ]
+  },
+  {
+    "id": "q06",
+    "type": "multi_hop",
+    "question": "Which AI companies were founded by people who previously worked at OpenAI?",
+    "ground_truth": "Anthropic (founded by Dario Amodei, Daniela Amodei, and Tom Brown, all former OpenAI employees) and Safe Superintelligence (founded by Ilya Sutskever and Daniel Levy, both former OpenAI). Also Eureka Labs, founded by Andrej Karpathy.",
+    "flat_answer": "The AI companies founded by people who previously worked at OpenAI are xAI, founded by Elon Musk, and Anthropic, founded by Dario Amodei and Daniela Amodei. Additionally, Safe Superintelligence Inc. was founded by Ilya Sutskever after leaving OpenAI.",
+    "flat_score": 0.5,
+    "flat_halluc": true,
+    "flat_latency": 1.85,
+    "flat_retrieved": [
+      "doc_01_openai",
+      "doc_06_xai",
+      "doc_15_ilya_sutskever",
+      "doc_02_anthropic"
+    ],
+    "graph_answer": "The AI companies founded by people who previously worked at OpenAI are Anthropic and Safe Superintelligence Inc.",
+    "graph_score": 0.5,
+    "graph_halluc": false,
+    "graph_latency": 1.8,
+    "graph_seeds": [
+      "Sam Altman",
+      "San Francisco",
+      "Ilya Sutskever",
+      "Elon Musk",
+      "OpenAI",
+      "Microsoft"
+    ],
+    "graph_subgraph": [
+      104,
+      165
+    ]
+  },
+  {
+    "id": "q07",
+    "type": "multi_hop",
+    "question": "Who co-founded the Transformer paper Attention Is All You Need and later founded an AI startup?",
+    "ground_truth": "Aidan Gomez was a co-author of Attention Is All You Need at Google Brain and later co-founded Cohere in 2019.",
+    "flat_answer": "I don't have enough information.",
+    "flat_score": 0.0,
+    "flat_halluc": false,
+    "flat_latency": 1.08,
+    "flat_retrieved": [
+      "doc_04_google_brain",
+      "doc_01_openai",
+      "doc_06_xai",
+      "doc_02_anthropic"
+    ],
+    "graph_answer": "Aidan Gomez co-founded the Transformer paper Attention Is All You Need and later founded the AI startup Cohere.",
+    "graph_score": 1.0,
+    "graph_halluc": false,
+    "graph_latency": 2.4,
+    "graph_seeds": [
+      "Greg Corrado",
+      "Ashish Vaswani",
+      "Niki Parmar",
+      "Andrew Ng",
+      "Llion Jones",
+      "Illia Polosukhin",
+      "Attention Is All You Need",
+      "Noam Shazeer",
+      "Jakob Uszkoreit",
+      "Lukasz Kaiser"
+    ],
+    "graph_subgraph": [
+      19,
+      13
+    ]
+  },
+  {
+    "id": "q08",
+    "type": "multi_hop",
+    "question": "Which AI startups have founders who previously worked at DeepMind?",
+    "ground_truth": "Inflection AI was co-founded by Mustafa Suleyman, who previously co-founded DeepMind. Mistral AI was co-founded by Arthur Mensch, who worked at Google DeepMind.",
+    "flat_answer": "Inflection AI has a founder, Mustafa Suleyman, who previously co-founded DeepMind.",
+    "flat_score": 0.5,
+    "flat_halluc": false,
+    "flat_latency": 2.64,
+    "flat_retrieved": [
+      "doc_03_deepmind",
+      "doc_05_inflection",
+      "doc_06_xai",
+      "doc_01_openai"
+    ],
+    "graph_answer": "Mistral AI, founded by Arthur Mensch, has a founder who previously worked at Google DeepMind.",
+    "graph_score": 0.5,
+    "graph_halluc": false,
+    "graph_latency": 1.97,
+    "graph_seeds": [
+      "Lee Sedol",
+      "Demis Hassabis",
+      "DeepMind",
+      "Google DeepMind",
+      "AlphaGo",
+      "Mustafa Suleyman"
+    ],
+    "graph_subgraph": [
+      56,
+      90
+    ]
+  },
+  {
+    "id": "q09",
+    "type": "multi_hop",
+    "question": "How is Elon Musk connected to OpenAI and to xAI?",
+    "ground_truth": "Elon Musk co-founded OpenAI in 2015 but left the board in 2018. He later founded xAI in March 2023.",
+    "flat_answer": "Elon Musk is connected to OpenAI as a co-founder, but he left the OpenAI board in 2018 due to conflicts of interest with his work at Tesla. He is also the founder of xAI, an artificial intelligence company established in March 2023.",
+    "flat_score": 1.0,
+    "flat_halluc": false,
+    "flat_latency": 1.74,
+    "flat_retrieved": [
+      "doc_06_xai",
+      "doc_01_openai",
+      "doc_13_tesla",
+      "doc_15_ilya_sutskever"
+    ],
+    "graph_answer": "Elon Musk co-founded OpenAI and left the organization in 2018. He founded xAI in March 2023.",
+    "graph_score": 1.0,
+    "graph_halluc": false,
+    "graph_latency": 1.74,
+    "graph_seeds": [
+      "March 2023",
+      "SpaceX",
+      "Tesla",
+      "X platform",
+      "Elon Musk",
+      "OpenAI",
+      "xAI",
+      "Grok chatbot"
+    ],
+    "graph_subgraph": [
+      84,
+      138
+    ]
+  },
+  {
+    "id": "q10",
+    "type": "multi_hop",
+    "question": "Which companies has Microsoft invested in or hired leadership from?",
+    "ground_truth": "Microsoft invested 1 billion in OpenAI in 2019 and 10 billion in 2023. In 2024 Microsoft hired Mustafa Suleyman from Inflection AI to lead Microsoft AI. Microsoft also acquired GitHub in 2018.",
+    "flat_answer": "Microsoft has invested in OpenAI, with a total investment of 11 billion dollars (1 billion in 2019 and 10 billion in 2023). Additionally, Microsoft hired Mustafa Suleyman to lead the new Microsoft AI division in 2024, and most Inflection AI employees joined Microsoft.",
+    "flat_score": 0.5,
+    "flat_halluc": true,
+    "flat_latency": 1.95,
+    "flat_retrieved": [
+      "doc_11_microsoft_ai",
+      "doc_05_inflection",
+      "doc_01_openai",
+      "doc_13_tesla"
+    ],
+    "graph_answer": "Microsoft invested in OpenAI and hired Mustafa Suleyman.",
+    "graph_score": 0.5,
+    "graph_halluc": false,
+    "graph_latency": 1.76,
+    "graph_seeds": [
+      "Bill Gates",
+      "Albuquerque",
+      "Satya Nadella",
+      "New Mexico",
+      "GitHub",
+      "Microsoft",
+      "Paul Allen"
+    ],
+    "graph_subgraph": [
+      48,
+      84
+    ]
+  },
+  {
+    "id": "q11",
+    "type": "multi_hop",
+    "question": "What is the connection between Ilya Sutskever and Geoffrey Hinton?",
+    "ground_truth": "Ilya Sutskever was Geoffrey Hinton's PhD student at the University of Toronto. Both later worked at Google.",
+    "flat_answer": "Ilya Sutskever was Geoffrey Hinton's PhD student at the University of Toronto.",
+    "flat_score": 0.5,
+    "flat_halluc": false,
+    "flat_latency": 1.27,
+    "flat_retrieved": [
+      "doc_16_geoffrey_hinton",
+      "doc_15_ilya_sutskever",
+      "doc_17_safe_superintelligence",
+      "doc_07_cohere"
+    ],
+    "graph_answer": "Ilya Sutskever was a PhD student of Geoffrey Hinton at the University of Toronto.",
+    "graph_score": 0.5,
+    "graph_halluc": false,
+    "graph_latency": 2.34,
+    "graph_seeds": [
+      "Turing Award",
+      "May 2023",
+      "Geoffrey Hinton",
+      "Ilya Sutskever",
+      "SSI",
+      "University of Toronto",
+      "British-Canadian",
+      "Deep Learning"
+    ],
+    "graph_subgraph": [
+      54,
+      94
+    ]
+  },
+  {
+    "id": "q12",
+    "type": "multi_hop",
+    "question": "Which AI labs has Nvidia invested in?",
+    "ground_truth": "In 2024 Nvidia invested in Cohere, Hugging Face, and Mistral AI.",
+    "flat_answer": "Nvidia invested in Cohere, Hugging Face, and Mistral AI in 2024.",
+    "flat_score": 1.0,
+    "flat_halluc": false,
+    "flat_latency": 1.0,
+    "flat_retrieved": [
+      "doc_12_nvidia",
+      "doc_01_openai",
+      "doc_06_xai",
+      "doc_03_deepmind"
+    ],
+    "graph_answer": "Nvidia has invested in Cohere, Hugging Face, and Mistral AI.",
+    "graph_score": 1.0,
+    "graph_halluc": false,
+    "graph_latency": 2.06,
+    "graph_seeds": [
+      "Nvidia",
+      "H100",
+      "Jensen Huang",
+      "A100",
+      "Curtis Priem",
+      "Chris Malachowsky"
+    ],
+    "graph_subgraph": [
+      55,
+      92
+    ]
+  },
+  {
+    "id": "q13",
+    "type": "multi_hop",
+    "question": "Which AI startup was founded by former Meta researchers who worked on LLaMA?",
+    "ground_truth": "Mistral AI was co-founded by Guillaume Lample and Timothée Lacroix, who previously worked at Meta on the LLaMA model.",
+    "flat_answer": "Mistral AI is the startup founded by former Meta researchers who worked on LLaMA.",
+    "flat_score": 1.0,
+    "flat_halluc": false,
+    "flat_latency": 1.66,
+    "flat_retrieved": [
+      "doc_10_meta_ai",
+      "doc_09_mistral",
+      "doc_01_openai",
+      "doc_06_xai"
+    ],
+    "graph_answer": "Mistral AI was founded by former Meta researchers who worked on LLaMA.",
+    "graph_score": 0.5,
+    "graph_halluc": false,
+    "graph_latency": 2.19,
+    "graph_seeds": [
+      "Meta Platforms",
+      "Instagram",
+      "LLaMA",
+      "LLaMA 2",
+      "Meta AI",
+      "FAIR",
+      "Meta"
+    ],
+    "graph_subgraph": [
+      20,
+      25
+    ]
+  },
+  {
+    "id": "q14",
+    "type": "multi_hop",
+    "question": "Trace Andrej Karpathy's career across companies.",
+    "ground_truth": "Andrej Karpathy was a founding member of OpenAI in 2015. He left OpenAI in 2017 to become Director of AI at Tesla. He returned to OpenAI in February 2023 and left again in February 2024 to start Eureka Labs.",
+    "flat_answer": "Andrej Karpathy's career across companies is as follows: He was a founding member of OpenAI in 2015, left OpenAI in 2017 to become Director of AI at Tesla, where he worked until 2022. He returned to OpenAI in February 2023 and left again in February 2024 to start the AI education startup Eureka Labs.",
+    "flat_score": 0.5,
+    "flat_halluc": true,
+    "flat_latency": 2.31,
+    "flat_retrieved": [
+      "doc_14_andrej_karpathy",
+      "doc_18_dario_amodei",
+      "doc_13_tesla",
+      "doc_02_anthropic"
+    ],
+    "graph_answer": "Andrej Karpathy's career across companies is as follows:\n\n1. **OpenAI**: Co-founded in 2015, he served until 2017.\n2. **Tesla**: Joined as Director of AI from 2017 to 2022.\n3. **OpenAI**: Returned in February 2023.\n4. **Eureka Labs**: Founded after leaving OpenAI in February 2024.",
+    "graph_score": 0.5,
+    "graph_halluc": false,
+    "graph_latency": 2.97,
+    "graph_seeds": [
+      "Andrej Karpathy",
+      "Tesla",
+      "Google",
+      "OpenAI",
+      "DeepMind",
+      "Eureka Labs",
+      "February 2024"
+    ],
+    "graph_subgraph": [
+      107,
+      171
+    ]
+  },
+  {
+    "id": "q15",
+    "type": "multi_hop",
+    "question": "Which 2018 Turing Award winners are mentioned and where did they work?",
+    "ground_truth": "Yann LeCun (Meta AI), Geoffrey Hinton (Google until May 2023), and Yoshua Bengio shared the 2018 Turing Award.",
+    "flat_answer": "The 2018 Turing Award winners mentioned are Geoffrey Hinton, Yann LeCun, and Yoshua Bengio. Geoffrey Hinton worked at Google, Yann LeCun worked at Meta AI, and Yoshua Bengio's workplace is not specified in the provided passages.",
+    "flat_score": 0.5,
+    "flat_halluc": false,
+    "flat_latency": 1.53,
+    "flat_retrieved": [
+      "doc_16_geoffrey_hinton",
+      "doc_04_google_brain",
+      "doc_12_nvidia",
+      "doc_10_meta_ai"
+    ],
+    "graph_answer": "The 2018 Turing Award winners mentioned are Geoffrey Hinton, Yann LeCun, and Yoshua Bengio. Geoffrey Hinton worked at Google, and Yann LeCun led Meta AI.",
+    "graph_score": 0.5,
+    "graph_halluc": false,
+    "graph_latency": 3.53,
+    "graph_seeds": [
+      "Turing Award",
+      "May 2023",
+      "University of Toronto",
+      "British-Canadian",
+      "Deep Learning"
+    ],
+    "graph_subgraph": [
+      20,
+      26
+    ]
+  },
+  {
+    "id": "q16",
+    "type": "thematic",
+    "question": "Which companies are major competitors of OpenAI in the large language model space?",
+    "ground_truth": "Anthropic (Claude), Google DeepMind (Gemini), Meta AI (LLaMA), Mistral AI, xAI (Grok), and Cohere are major competitors.",
+    "flat_answer": "Major competitors of OpenAI in the large language model space include Anthropic, which developed the Claude family of models, and Meta AI, which released the LLaMA models.",
+    "flat_score": 0.5,
+    "flat_halluc": false,
+    "flat_latency": 1.53,
+    "flat_retrieved": [
+      "doc_01_openai",
+      "doc_02_anthropic",
+      "doc_10_meta_ai",
+      "doc_15_ilya_sutskever"
+    ],
+    "graph_answer": "The major competitors of OpenAI in the large language model space are Anthropic, DeepMind, Cohere, Hugging Face, Mistral AI, and xAI.",
+    "graph_score": 0.5,
+    "graph_halluc": true,
+    "graph_latency": 3.44,
+    "graph_seeds": [
+      "Sam Altman",
+      "Anthropic",
+      "San Francisco",
+      "Cohere",
+      "Ilya Sutskever",
+      "Google",
+      "Elon Musk",
+      "OpenAI",
+      "Meta",
+      "Microsoft"
+    ],
+    "graph_subgraph": [
+      128,
+      196
+    ]
+  },
+  {
+    "id": "q17",
+    "type": "thematic",
+    "question": "Summarize the relationship between Google and major AI labs.",
+    "ground_truth": "Google acquired DeepMind in 2014 and merged it with Google Brain in 2023 to form Google DeepMind. Google invested 2 billion dollars in Anthropic in 2023. Google also invested in Hugging Face. Many AI startup founders are alumni of Google Brain (Ilya Sutskever, Aidan Gomez, Arthur Mensch).",
+    "flat_answer": "Google has a significant relationship with major AI labs, particularly through its own Google Brain, which was founded in 2011 and merged with DeepMind in April 2023 to create Google DeepMind. DeepMind, acquired by Google in 2014, is known for its development of AlphaGo. Additionally, Ilya Sutskever, a co-founder of OpenAI, previously worked at Google Brain, indicating a connection between Google and OpenAI as well.",
+    "flat_score": 0.5,
+    "flat_halluc": true,
+    "flat_latency": 1.9,
+    "flat_retrieved": [
+      "doc_04_google_brain",
+      "doc_01_openai",
+      "doc_03_deepmind",
+      "doc_10_meta_ai"
+    ],
+    "graph_answer": "Google has a significant relationship with major AI labs, having acquired DeepMind in 2014, which later merged with Google Brain in 2023 to form Google DeepMind. Google also invested 2 billion dollars in Anthropic in 2023. Additionally, Google Brain was founded in 2011 and contributed to key advancements in AI, such as the Transformer architecture. Major AI labs, including OpenAI and Anthropic, rely on Nvidia hardware, which is also essential for their operations.",
+    "graph_score": 0.5,
+    "graph_halluc": true,
+    "graph_latency": 3.67,
+    "graph_seeds": [
+      "Facebook AI Research",
+      "Microsoft AI",
+      "Google",
+      "Google Brain",
+      "OpenAI",
+      "DeepMind",
+      "Research",
+      "Andrew Ng",
+      "Google DeepMind",
+      "AlphaGo",
+      "Microsoft"
+    ],
+    "graph_subgraph": [
+      106,
+      170
+    ]
+  },
+  {
+    "id": "q18",
+    "type": "thematic",
+    "question": "Which French AI companies are mentioned and what are their products?",
+    "ground_truth": "Hugging Face (French-American, Transformers library) and Mistral AI (French, open-weight Mistral 7B and Mixtral 8x7B models).",
+    "flat_answer": "The French AI companies mentioned are:\n\n1. **Mistral AI** - Products: Mistral 7B and Mixtral 8x7B (open-weight models).\n2. **Hugging Face** - Products: Open-source Transformers library and Hugging Face Hub model repository.",
+    "flat_score": 0.5,
+    "flat_halluc": false,
+    "flat_latency": 1.88,
+    "flat_retrieved": [
+      "doc_09_mistral",
+      "doc_08_huggingface",
+      "doc_06_xai",
+      "doc_10_meta_ai"
+    ],
+    "graph_answer": "The French AI company mentioned is Mistral AI, which released the products Mistral 7B and Mixtral 8x7B.",
+    "graph_score": 0.5,
+    "graph_halluc": false,
+    "graph_latency": 2.46,
+    "graph_seeds": [
+      "Paris",
+      "LLaMA",
+      "Mistral 7B",
+      "Microsoft AI",
+      "Timothée Lacroix",
+      "Mistral AI"
+    ],
+    "graph_subgraph": [
+      31,
+      51
+    ]
+  },
+  {
+    "id": "q19",
+    "type": "multi_hop",
+    "question": "Who founded Safe Superintelligence and what was their previous role?",
+    "ground_truth": "Safe Superintelligence was founded in June 2024 by Ilya Sutskever (co-founder and former Chief Scientist of OpenAI), Daniel Gross (previously a partner at Y Combinator), and Daniel Levy (previously at OpenAI).",
+    "flat_answer": "Safe Superintelligence was founded by Ilya Sutskever, Daniel Gross, and Daniel Levy. Ilya Sutskever was previously the Chief Scientist of OpenAI, Daniel Gross was a partner at Y Combinator, and Daniel Levy worked at OpenAI before joining SSI.",
+    "flat_score": 1.0,
+    "flat_halluc": false,
+    "flat_latency": 2.07,
+    "flat_retrieved": [
+      "doc_17_safe_superintelligence",
+      "doc_15_ilya_sutskever",
+      "doc_02_anthropic",
+      "doc_01_openai"
+    ],
+    "graph_answer": "Ilya Sutskever founded Safe Superintelligence Inc. and was previously the Chief Scientist of OpenAI.",
+    "graph_score": 0.5,
+    "graph_halluc": false,
+    "graph_latency": 2.14,
+    "graph_seeds": [
+      "Tel Aviv",
+      "Y Combinator",
+      "Palo Alto",
+      "June 2024",
+      "SSI",
+      "Safe Superintelligence Inc"
+    ],
+    "graph_subgraph": [
+      19,
+      28
+    ]
+  },
+  {
+    "id": "q20",
+    "type": "multi_hop",
+    "question": "Name AI startups co-founded by former Google or DeepMind employees.",
+    "ground_truth": "Inflection AI (Mustafa Suleyman, ex-DeepMind), Cohere (Aidan Gomez, ex-Google Brain), Mistral AI (Arthur Mensch, ex-Google DeepMind), OpenAI (Ilya Sutskever, ex-Google Brain), and Safe Superintelligence (Ilya Sutskever, ex-Google Brain).",
+    "flat_answer": "AI startups co-founded by former Google or DeepMind employees include OpenAI, co-founded by Ilya Sutskever, who previously worked at Google Brain, and Inflection AI, co-founded by Mustafa Suleyman, who co-founded DeepMind.",
+    "flat_score": 0.5,
+    "flat_halluc": false,
+    "flat_latency": 1.61,
+    "flat_retrieved": [
+      "doc_03_deepmind",
+      "doc_01_openai",
+      "doc_04_google_brain",
+      "doc_05_inflection"
+    ],
+    "graph_answer": "The AI startups co-founded by former Google or DeepMind employees are:\n\n1. OpenAI (co-founded by Ilya Sutskever)\n2. Anthropic (co-founded by Dario Amodei and Daniela Amodei)\n3. Inflection AI (co-founded by Mustafa Suleyman)\n4. Cohere (founded by Aidan Gomez)\n5. Mistral AI (founded by Arthur Mensch)",
+    "graph_score": 0.5,
+    "graph_halluc": false,
+    "graph_latency": 3.36,
+    "graph_seeds": [
+      "Demis Hassabis",
+      "Google",
+      "Mustafa Suleyman",
+      "DeepMind",
+      "Google Brain",
+      "AlphaGo",
+      "Google DeepMind"
+    ],
+    "graph_subgraph": [
+      80,
+      130
+    ]
+  }
+]

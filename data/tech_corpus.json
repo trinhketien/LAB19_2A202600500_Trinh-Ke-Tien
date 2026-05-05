@@ -1,0 +1,74 @@
+[
+  {
+    "id": "doc_01_openai",
+    "text": "OpenAI is an artificial intelligence research laboratory founded in December 2015 by Sam Altman, Elon Musk, Greg Brockman, Ilya Sutskever, John Schulman, and Wojciech Zaremba in San Francisco. The company developed GPT-3 in 2020 and GPT-4 in 2023. Microsoft invested 10 billion dollars in OpenAI in 2023. Sam Altman serves as the CEO. Ilya Sutskever previously worked as a research scientist at Google Brain before co-founding OpenAI."
+  },
+  {
+    "id": "doc_02_anthropic",
+    "text": "Anthropic is an AI safety company founded in 2021 by Dario Amodei and Daniela Amodei in San Francisco. Both founders previously worked at OpenAI, where Dario was VP of Research. Anthropic developed the Claude family of large language models. Google invested 2 billion dollars in Anthropic in 2023, and Amazon invested 4 billion dollars in 2023. Tom Brown, who led the GPT-3 paper at OpenAI, also joined Anthropic as a co-founder."
+  },
+  {
+    "id": "doc_03_deepmind",
+    "text": "DeepMind is an AI research laboratory founded in London in 2010 by Demis Hassabis, Shane Legg, and Mustafa Suleyman. Google acquired DeepMind in 2014 for approximately 500 million dollars. DeepMind created AlphaGo, which defeated Go champion Lee Sedol in 2016. Demis Hassabis remains the CEO. In 2023 DeepMind merged with Google Brain to form Google DeepMind."
+  },
+  {
+    "id": "doc_04_google_brain",
+    "text": "Google Brain was a deep learning research team founded in 2011 at Google by Jeff Dean, Greg Corrado, and Andrew Ng. Researchers at Google Brain authored the seminal Transformer paper Attention Is All You Need in 2017. The eight authors include Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan Gomez, Lukasz Kaiser, and Illia Polosukhin. Google Brain merged with DeepMind in April 2023 to create Google DeepMind."
+  },
+  {
+    "id": "doc_05_inflection",
+    "text": "Inflection AI was founded in 2022 by Mustafa Suleyman, Reid Hoffman, and Karen Simonyan. Mustafa Suleyman previously co-founded DeepMind. Inflection developed the Pi chatbot. In March 2024 Microsoft hired Mustafa Suleyman to lead Microsoft AI, and most Inflection employees joined Microsoft. Reid Hoffman is also a co-founder of LinkedIn."
+  },
+  {
+    "id": "doc_06_xai",
+    "text": "xAI is an artificial intelligence company founded by Elon Musk in March 2023 in San Francisco. xAI developed the Grok chatbot, integrated with the X platform. Elon Musk also founded Tesla in 2003 and SpaceX in 2002. He was previously a co-founder of OpenAI but left the OpenAI board in 2018 due to conflicts of interest with Tesla AI work."
+  },
+  {
+    "id": "doc_07_cohere",
+    "text": "Cohere is a Canadian AI company founded in Toronto in 2019 by Aidan Gomez, Ivan Zhang, and Nick Frosst. Aidan Gomez was a co-author of the Transformer paper Attention Is All You Need at Google Brain. Cohere builds enterprise large language models and raised funding from Nvidia, Oracle, and Salesforce in 2024. Cohere is led by CEO Aidan Gomez."
+  },
+  {
+    "id": "doc_08_huggingface",
+    "text": "Hugging Face is a French-American AI company founded in 2016 in New York City by Clement Delangue, Julien Chaumond, and Thomas Wolf. The company is famous for its open-source Transformers library and the Hugging Face Hub model repository. Hugging Face raised a Series D round of 235 million dollars in 2023 from investors including Google, Amazon, Nvidia, and Salesforce."
+  },
+  {
+    "id": "doc_09_mistral",
+    "text": "Mistral AI is a French AI startup founded in April 2023 in Paris by Arthur Mensch, Guillaume Lample, and Timothée Lacroix. Arthur Mensch previously worked as a research scientist at Google DeepMind. Guillaume Lample and Timothée Lacroix previously worked at Meta on the LLaMA model. Mistral released open-weight models including Mistral 7B and Mixtral 8x7B in 2023."
+  },
+  {
+    "id": "doc_10_meta_ai",
+    "text": "Meta AI, formerly Facebook AI Research or FAIR, was founded in 2013 by Mark Zuckerberg and led initially by Yann LeCun. Yann LeCun is also a Turing Award winner from 2018, shared with Yoshua Bengio and Geoffrey Hinton. Meta released LLaMA in February 2023 and LLaMA 2 in July 2023 as open-weight models. Meta AI is part of Meta Platforms, the parent company of Facebook and Instagram."
+  },
+  {
+    "id": "doc_11_microsoft_ai",
+    "text": "Microsoft is an American technology company founded by Bill Gates and Paul Allen in 1975 in Albuquerque, New Mexico. Satya Nadella has been CEO since 2014. Microsoft invested 1 billion dollars in OpenAI in 2019, followed by an additional 10 billion dollars in 2023. In 2024 Microsoft hired Mustafa Suleyman to lead the new Microsoft AI division. Microsoft owns GitHub, which it acquired in 2018."
+  },
+  {
+    "id": "doc_12_nvidia",
+    "text": "Nvidia is a chip company founded in 1993 by Jensen Huang, Chris Malachowsky, and Curtis Priem. Jensen Huang remains CEO. Nvidia designs GPUs essential for training large language models, including the A100 and H100 accelerators. In 2024 Nvidia invested in Cohere, Hugging Face, and Mistral AI. Most major AI labs including OpenAI, Anthropic, and Google rely on Nvidia hardware."
+  },
+  {
+    "id": "doc_13_tesla",
+    "text": "Tesla is an electric vehicle and clean energy company founded in 2003 by Martin Eberhard and Marc Tarpenning. Elon Musk joined as chairman and largest investor in 2004 and became CEO in 2008. Tesla acquired the AI company DeepScale in 2019. Andrej Karpathy served as Director of AI at Tesla from 2017 to 2022, after which he briefly returned to OpenAI."
+  },
+  {
+    "id": "doc_14_andrej_karpathy",
+    "text": "Andrej Karpathy is an AI researcher who was a founding member of OpenAI in 2015. He left OpenAI in 2017 to become Director of AI at Tesla, where he led Autopilot computer vision. Karpathy returned to OpenAI in February 2023 and left again in February 2024 to start the AI education startup Eureka Labs. He is widely known for educational content on neural networks."
+  },
+  {
+    "id": "doc_15_ilya_sutskever",
+    "text": "Ilya Sutskever is a co-founder and former Chief Scientist of OpenAI. Before OpenAI he worked at Google Brain, where he co-developed the seq2seq architecture and worked on AlphaGo. He left OpenAI in May 2024 after a dispute on the OpenAI board. In June 2024 he founded Safe Superintelligence Inc, also known as SSI, with Daniel Gross and Daniel Levy."
+  },
+  {
+    "id": "doc_16_geoffrey_hinton",
+    "text": "Geoffrey Hinton is a British-Canadian computer scientist often called the Godfather of Deep Learning. He won the Turing Award in 2018 with Yann LeCun and Yoshua Bengio. Hinton was a Vice President at Google from 2013 until May 2023, when he resigned to speak freely about AI risks. Ilya Sutskever was Hinton's PhD student at the University of Toronto."
+  },
+  {
+    "id": "doc_17_safe_superintelligence",
+    "text": "Safe Superintelligence Inc, abbreviated as SSI, is an AI startup founded in June 2024 by Ilya Sutskever, Daniel Gross, and Daniel Levy. The company has offices in Palo Alto and Tel Aviv. Its sole stated mission is to build a safe superintelligence. Daniel Gross was previously a partner at Y Combinator. Daniel Levy worked at OpenAI before joining SSI."
+  },
+  {
+    "id": "doc_18_dario_amodei",
+    "text": "Dario Amodei is the CEO and co-founder of Anthropic. Before founding Anthropic in 2021, Dario was Vice President of Research at OpenAI from 2016 to 2020. He led the GPT-2 and GPT-3 efforts at OpenAI. He holds a PhD in physics from Princeton University. His sister Daniela Amodei is the President of Anthropic."
+  }
+]

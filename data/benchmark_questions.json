@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q01",
+    "type": "factoid",
+    "question": "Who is the CEO of OpenAI?",
+    "ground_truth": "Sam Altman",
+    "key_entities": ["OpenAI", "Sam Altman"]
+  },
+  {
+    "id": "q02",
+    "type": "factoid",
+    "question": "When was Anthropic founded and by whom?",
+    "ground_truth": "Anthropic was founded in 2021 by Dario Amodei and Daniela Amodei.",
+    "key_entities": ["Anthropic", "Dario Amodei", "Daniela Amodei"]
+  },
+  {
+    "id": "q03",
+    "type": "factoid",
+    "question": "Who acquired DeepMind and in what year?",
+    "ground_truth": "Google acquired DeepMind in 2014.",
+    "key_entities": ["Google", "DeepMind"]
+  },
+  {
+    "id": "q04",
+    "type": "factoid",
+    "question": "Which company developed the Grok chatbot?",
+    "ground_truth": "xAI",
+    "key_entities": ["xAI", "Grok"]
+  },
+  {
+    "id": "q05",
+    "type": "factoid",
+    "question": "Who founded Microsoft?",
+    "ground_truth": "Bill Gates and Paul Allen founded Microsoft in 1975.",
+    "key_entities": ["Microsoft", "Bill Gates", "Paul Allen"]
+  },
+  {
+    "id": "q06",
+    "type": "multi_hop",
+    "question": "Which AI companies were founded by people who previously worked at OpenAI?",
+    "ground_truth": "Anthropic (founded by Dario Amodei, Daniela Amodei, and Tom Brown, all former OpenAI employees) and Safe Superintelligence (founded by Ilya Sutskever and Daniel Levy, both former OpenAI). Also Eureka Labs, founded by Andrej Karpathy.",
+    "key_entities": ["Anthropic", "Safe Superintelligence", "Dario Amodei", "Ilya Sutskever", "OpenAI"]
+  },
+  {
+    "id": "q07",
+    "type": "multi_hop",
+    "question": "Who co-founded the Transformer paper Attention Is All You Need and later founded an AI startup?",
+    "ground_truth": "Aidan Gomez was a co-author of Attention Is All You Need at Google Brain and later co-founded Cohere in 2019.",
+    "key_entities": ["Aidan Gomez", "Cohere", "Transformer", "Google Brain"]
+  },
+  {
+    "id": "q08",
+    "type": "multi_hop",
+    "question": "Which AI startups have founders who previously worked at DeepMind?",
+    "ground_truth": "Inflection AI was co-founded by Mustafa Suleyman, who previously co-founded DeepMind. Mistral AI was co-founded by Arthur Mensch, who worked at Google DeepMind.",
+    "key_entities": ["Inflection", "Mistral", "DeepMind", "Mustafa Suleyman", "Arthur Mensch"]
+  },
+  {
+    "id": "q09",
+    "type": "multi_hop",
+    "question": "How is Elon Musk connected to OpenAI and to xAI?",
+    "ground_truth": "Elon Musk co-founded OpenAI in 2015 but left the board in 2018. He later founded xAI in March 2023.",
+    "key_entities": ["Elon Musk", "OpenAI", "xAI"]
+  },
+  {
+    "id": "q10",
+    "type": "multi_hop",
+    "question": "Which companies has Microsoft invested in or hired leadership from?",
+    "ground_truth": "Microsoft invested 1 billion in OpenAI in 2019 and 10 billion in 2023. In 2024 Microsoft hired Mustafa Suleyman from Inflection AI to lead Microsoft AI. Microsoft also acquired GitHub in 2018.",
+    "key_entities": ["Microsoft", "OpenAI", "Inflection", "Mustafa Suleyman"]
+  },
+  {
+    "id": "q11",
+    "type": "multi_hop",
+    "question": "What is the connection between Ilya Sutskever and Geoffrey Hinton?",
+    "ground_truth": "Ilya Sutskever was Geoffrey Hinton's PhD student at the University of Toronto. Both later worked at Google.",
+    "key_entities": ["Ilya Sutskever", "Geoffrey Hinton", "University of Toronto"]
+  },
+  {
+    "id": "q12",
+    "type": "multi_hop",
+    "question": "Which AI labs has Nvidia invested in?",
+    "ground_truth": "In 2024 Nvidia invested in Cohere, Hugging Face, and Mistral AI.",
+    "key_entities": ["Nvidia", "Cohere", "Hugging Face", "Mistral"]
+  },
+  {
+    "id": "q13",
+    "type": "multi_hop",
+    "question": "Which AI startup was founded by former Meta researchers who worked on LLaMA?",
+    "ground_truth": "Mistral AI was co-founded by Guillaume Lample and Timothée Lacroix, who previously worked at Meta on the LLaMA model.",
+    "key_entities": ["Mistral", "Meta", "LLaMA", "Guillaume Lample", "Timothée Lacroix"]
+  },
+  {
+    "id": "q14",
+    "type": "multi_hop",
+    "question": "Trace Andrej Karpathy's career across companies.",
+    "ground_truth": "Andrej Karpathy was a founding member of OpenAI in 2015. He left OpenAI in 2017 to become Director of AI at Tesla. He returned to OpenAI in February 2023 and left again in February 2024 to start Eureka Labs.",
+    "key_entities": ["Andrej Karpathy", "OpenAI", "Tesla", "Eureka Labs"]
+  },
+  {
+    "id": "q15",
+    "type": "multi_hop",
+    "question": "Which 2018 Turing Award winners are mentioned and where did they work?",
+    "ground_truth": "Yann LeCun (Meta AI), Geoffrey Hinton (Google until May 2023), and Yoshua Bengio shared the 2018 Turing Award.",
+    "key_entities": ["Yann LeCun", "Geoffrey Hinton", "Yoshua Bengio", "Turing Award"]
+  },
+  {
+    "id": "q16",
+    "type": "thematic",
+    "question": "Which companies are major competitors of OpenAI in the large language model space?",
+    "ground_truth": "Anthropic (Claude), Google DeepMind (Gemini), Meta AI (LLaMA), Mistral AI, xAI (Grok), and Cohere are major competitors.",
+    "key_entities": ["Anthropic", "Google DeepMind", "Meta", "Mistral", "xAI", "Cohere"]
+  },
+  {
+    "id": "q17",
+    "type": "thematic",
+    "question": "Summarize the relationship between Google and major AI labs.",
+    "ground_truth": "Google acquired DeepMind in 2014 and merged it with Google Brain in 2023 to form Google DeepMind. Google invested 2 billion dollars in Anthropic in 2023. Google also invested in Hugging Face. Many AI startup founders are alumni of Google Brain (Ilya Sutskever, Aidan Gomez, Arthur Mensch).",
+    "key_entities": ["Google", "DeepMind", "Anthropic", "Hugging Face", "Google Brain"]
+  },
+  {
+    "id": "q18",
+    "type": "thematic",
+    "question": "Which French AI companies are mentioned and what are their products?",
+    "ground_truth": "Hugging Face (French-American, Transformers library) and Mistral AI (French, open-weight Mistral 7B and Mixtral 8x7B models).",
+    "key_entities": ["Hugging Face", "Mistral", "France"]
+  },
+  {
+    "id": "q19",
+    "type": "multi_hop",
+    "question": "Who founded Safe Superintelligence and what was their previous role?",
+    "ground_truth": "Safe Superintelligence was founded in June 2024 by Ilya Sutskever (co-founder and former Chief Scientist of OpenAI), Daniel Gross (previously a partner at Y Combinator), and Daniel Levy (previously at OpenAI).",
+    "key_entities": ["Safe Superintelligence", "Ilya Sutskever", "Daniel Gross", "Daniel Levy"]
+  },
+  {
+    "id": "q20",
+    "type": "multi_hop",
+    "question": "Name AI startups co-founded by former Google or DeepMind employees.",
+    "ground_truth": "Inflection AI (Mustafa Suleyman, ex-DeepMind), Cohere (Aidan Gomez, ex-Google Brain), Mistral AI (Arthur Mensch, ex-Google DeepMind), OpenAI (Ilya Sutskever, ex-Google Brain), and Safe Superintelligence (Ilya Sutskever, ex-Google Brain).",
+    "key_entities": ["Inflection", "Cohere", "Mistral", "OpenAI", "Safe Superintelligence", "Google", "DeepMind"]
+  }
+]

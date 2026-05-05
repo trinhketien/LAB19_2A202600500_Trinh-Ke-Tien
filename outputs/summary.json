@@ -1,0 +1,83 @@
+{
+  "graph_stats": {
+    "num_nodes": 150,
+    "num_edges": 207,
+    "num_components": 14,
+    "avg_degree": 2.76
+  },
+  "flat_avg_score": 0.7,
+  "graph_avg_score": 0.7,
+  "delta": 0.0,
+  "flat_hallucinations": 4,
+  "graph_hallucinations": 2,
+  "flat_avg_latency_s": 1.57,
+  "graph_avg_latency_s": 2.37,
+  "by_type": {
+    "factoid": {
+      "flat": 1.0,
+      "graph": 1.0
+    },
+    "multi_hop": {
+      "flat": 0.625,
+      "graph": 0.625
+    },
+    "thematic": {
+      "flat": 0.5,
+      "graph": 0.5
+    }
+  },
+  "usage": {
+    "flat_index_embed": {
+      "prompt": 1635,
+      "completion": 0,
+      "calls": 1,
+      "elapsed": 1.4503796000499278,
+      "cost": 3.27e-05
+    },
+    "flat_query_embed": {
+      "prompt": 237,
+      "completion": 0,
+      "calls": 20,
+      "elapsed": 5.740831200033426,
+      "cost": 4.74e-06
+    },
+    "flatrag_gen": {
+      "prompt": 9521,
+      "completion": 750,
+      "calls": 20,
+      "elapsed": 25.733176099834964,
+      "cost": 0.0018781499999999997
+    },
+    "query_ner": {
+      "prompt": 1377,
+      "completion": 363,
+      "calls": 20,
+      "elapsed": 18.8088684999384,
+      "cost": 0.0004243499999999999
+    },
+    "query_embed": {
+      "prompt": 237,
+      "completion": 0,
+      "calls": 20,
+      "elapsed": 5.6912804999738,
+      "cost": 4.74e-06
+    },
+    "graphrag_gen": {
+      "prompt": 34267,
+      "completion": 615,
+      "calls": 20,
+      "elapsed": 22.774273200077005,
+      "cost": 0.00550905
+    },
+    "judge": {
+      "prompt": 10325,
+      "completion": 1827,
+      "calls": 40,
+      "elapsed": 52.11780609987909,
+      "cost": 0.00264495
+    }
+  },
+  "total_cost_usd": 0.0105,
+  "total_calls": 141,
+  "total_elapsed_s": 132.3
+}
